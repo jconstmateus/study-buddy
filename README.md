@@ -145,17 +145,32 @@ This project is being built as a full-stack learning journey and portfolio piece
       <br/>
       <em>Tutor reply using conversation history and a system prompt</em>
     </td>
-    <!-- Quiz screenshot: when you have it, drag the image into the GitHub editor,
-         copy the user-attachments URL, and uncomment this cell.
     <td align="center">
-      <img src="PASTE_QUIZ_IMAGE_URL_HERE" width="500"/>
+      <img src="https://github.com/user-attachments/assets/a3d483f0-e266-4d09-a6a9-f3b9d2737478" width="500"/>
       <br/>
       <em>AI-generated practice quiz with auto-grading</em>
     </td>
-    -->
   </tr>
 </table>
 </div>
+
+<div>
+<table align="center" width="100%">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/b79e1b2f-1e24-4ecc-a37f-6ea5efa15aff" width="500"/>
+      <br/>
+      <em>Failed quiz attempt, with the option to try again</em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/b3dba022-2d24-4f41-a7b8-662725f4a384" width="500"/>
+      <br/>
+      <em>Successful quiz attempt, with the option to create a new one</em>
+    </td>
+  </tr>
+</table>
+</div>
+
 
 ## Roadmap
 
