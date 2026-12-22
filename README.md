@@ -6,7 +6,12 @@
   An AI-powered study platform combining a smart academic calendar with intelligent learning tools.
 </div>
 
----
+## Demo
+
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/bcf09d03-9f45-4db6-b5d3-6ff195afed1f" width="700" controls></video>
+  <br/>
+</div>
 
 ## About
 
